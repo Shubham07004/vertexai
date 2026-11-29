@@ -1,5 +1,4 @@
-
-# Environment variables
+# Environment files
 .env
 .env.*
 !.env.example
@@ -7,18 +6,11 @@
 # Firebase credentials
 serviceAccountKey.json
 
-# Node modules
+# Dependencies
 node_modules/
 
-# Build files
+# Build output
 dist/
-build/
 
 # Logs
 *.log
-npm-debug.log*
-
-# IDE and OS files
-.vscode/
-.DS_Store
-Thumbs.db

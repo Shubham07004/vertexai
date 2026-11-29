@@ -2,11 +2,11 @@ import { initializeApp } from "firebase/app";
 import { getAuth, GoogleAuthProvider } from "firebase/auth"
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
- authDomain: "aicodeeditor-8a382.firebaseapp.com",
-  projectId: "aicodeeditor-8a382",
-  storageBucket: "aicodeeditor-8a382.firebasestorage.app",
-  messagingSenderId: "969190786883",
-  appId: "1:969190786883:web:f8d523aa5f0f873d1011f6"
+authDomain: "vertexaiproject-152e6.firebaseapp.com",
+  projectId: "vertexaiproject-152e6",
+  storageBucket: "vertexaiproject-152e6.firebasestorage.app",
+  messagingSenderId: "575434875119",
+  appId: "1:575434875119:web:681e1c64cae568493a7b1a"
 };
 
 // Initialize Firebase
