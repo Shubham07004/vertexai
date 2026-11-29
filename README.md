@@ -163,7 +163,7 @@ Add a `.env.example` file with these names and empty values, so others can set u
 
 | Dashboard | IDE with AI chat |
 | --- | --- |
-| ![Dashboard](./docs/dashboard.png) | ![IDE](./docs/ide.png) |
+| ![Dashboard](https://drive.google.com/file/d/1femuKSv4_xbswZL5Unu0eznLI380FOLQ/view?usp=sharing) 
 
 ## Roadmap
 
@@ -175,7 +175,3 @@ Add a `.env.example` file with these names and empty values, so others can set u
 - [ ] Persist chat history on the server
 - [ ] Automated tests and CI
 
-## Author
-
-**Shubham**, B.Tech, Netaji Subhas University of Technology
-[GitHub](<your-github-link>) | [LinkedIn](<your-linkedin-link>)
