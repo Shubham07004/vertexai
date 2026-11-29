@@ -161,9 +161,8 @@ Add a `.env.example` file with these names and empty values, so others can set u
 
 <!-- Add 3 to 4 images: dashboard, IDE with AI chat, terminal, pricing page -->
 
-| Dashboard | IDE with AI chat |
-| --- | --- |
-| ![Dashboard](https://drive.google.com/file/d/1femuKSv4_xbswZL5Unu0eznLI380FOLQ/view?usp=sharing) 
+| Dashboard 
+| ![Dashboard](https://drive.google.com/uc?export=view&id=1femuKSv4_xbswZL5Unu0eznLI380FOLQ) 
 
 ## Roadmap
 
